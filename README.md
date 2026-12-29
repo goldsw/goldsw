@@ -14,8 +14,8 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
-![header](https://capsule-render.vercel.app/api?type=rect&color=auto&text=아여기에예쁜배경넣고싶다)
+<!-- -->
+<!-- ![header](https://capsule-render.vercel.app/api?type=rect&color=auto&text=안녕하세요) -->
 
 ## 👋 About Me
 * **물리 시뮬레이션, 그래픽스(OpenGL), 네트워크(WinSock)** 등 로우레벨 원리 탐구와 **유연한 아키텍처 설계**를 즐기는 프로그래머입니다.
